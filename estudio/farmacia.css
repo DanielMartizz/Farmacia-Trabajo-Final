@@ -1,0 +1,294 @@
+/* ==== Estilos Generales ==== */
+body {
+    font-family: 'Segoe UI', sans-serif; /* Fuente principal para todo el documento */
+    margin: 0; /* Quita el margen por defecto del navegador */
+    padding: 0; /* Quita el relleno por defecto del navegador */
+    min-height: 100vh; /* Asegura que el cuerpo ocupe al menos toda la altura de la ventana */
+    background-color: #f9f9f9; /* Color de fondo suave */
+    color: black; /* Color de texto principal */
+    background-image: url('../estudio/imagenes/body.png'); /* Imagen de fondo */
+img {
+    max-width: 100%; /* La imagen no excede el ancho de su contenedor */
+    height: auto; /* Mantiene la proporción de la imagen */
+    display: block; /* Evita espacios en blanco debajo de la imagen */
+}
+
+header {
+    background-color: #ffffff; /* Fondo blanco del encabezado */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Sombra sutil debajo del header */
+}
+
+/* ==== Checkbox oculto para menú hamburguesa ==== */
+#menu {
+    position: absolute; /* Posiciona el checkbox sobre el icono */
+    opacity: 0; /* Lo hace invisible pero funcional */
+    cursor: pointer; /* Cambia el cursor a mano */
+    width: 40px; /* Tamaño clicable ancho */
+    height: 40px; /* Tamaño clicable alto */
+    z-index: 2; /* Lo coloca por encima de otros elementos */
+}
+
+.inicio.menu {
+    display: flex; /* Alinea elementos en fila */
+    align-items: center; /* Centra verticalmente */
+    justify-content: flex-start; /* Alinea a la izquierda */
+    gap: 30%; /* Espacio proporcional entre elementos */
+    padding: 10px 20px; /* Espaciado interno */
+}
+
+.logo, .logo2 {
+    height: 180px; /* Altura fija para logos */
+}
+
+.menu-icon {
+    height: 60px; /* Altura del icono de menú */
+    cursor: pointer; /* Cursor de mano al pasar por encima */
+    display: flex; /* Mantiene imagen centrada */
+}
+
+.inicio.menu .menu-icon img {
+    width: 100%; /* Imagen ocupa todo el contenedor */
+    height: auto; /* Mantiene proporción */
+}
+
+/* ==== Menú desplegable ==== */
+nav.menu {
+    display: none; /* Oculto por defecto */
+}
+
+#menu:checked ~ nav.menu {
+    display: block; /* Se muestra al marcar el checkbox */
+}
+
+nav.menu ul {
+    list-style: none; /* Quita viñetas */
+    padding: 0; /* Sin padding */
+    margin: 10px 0; /* Margen vertical */
+}
+
+nav.menu ul li {
+    margin: 10px 0; /* Espacio entre elementos */
+}
+
+nav.menu ul li a {
+    text-decoration: none; /* Quita subrayado */
+    color: #0077cc; /* Color azul */
+    font-weight: bold; /* Texto en negrita */
+}
+
+/* ==== Iconos de redes sociales ==== */
+.social img {
+    height: 30px; /* Altura de iconos */
+    margin-right: 10px; /* Espaciado entre iconos */
+}
+
+/* ==== Slider principal ==== */
+.slider {
+    display: flex; /* Alinea imagen y texto en fila */
+    align-items: center; /* Centra verticalmente */
+    justify-content: space-between; /* Espacio máximo entre elementos */
+    padding: 40px 20px; /* Espaciado interno */
+    background-color: #e6f2ff; /* Fondo azul claro */
+    border-radius: 10px; /* Bordes redondeados */
+    min-height: 300px; /* Altura mínima */
+}
+
+.slider-text {
+    max-width: 50%; /* Limita el ancho del texto */
+}
+
+.slider-text h2 {
+    font-size: 28px; /* Tamaño título */
+    margin-bottom: 10px; /* Espacio debajo */
+}
+
+.slider-text p {
+    font-size: 16px; /* Tamaño párrafo */
+    margin-bottom: 10px; /* Espacio debajo */
+}
+
+.botones a {
+    display: inline-block; /* Permite margen y padding */
+    margin-right: 10px; /* Espacio entre botones */
+    padding: 8px 16px; /* Relleno interno */
+    background-color: #0077cc; /* Fondo azul */
+    color: white; /* Texto blanco */
+    text-decoration: none; /* Sin subrayado */
+    border-radius: 5px; /* Bordes redondeados */
+}
+
+.slider img {
+    max-width: 300px; /* Tamaño máximo de imagen */
+}
+
+/* ==== Sección de productos ==== */
+.products {
+    padding: 40px 20px; /* Espaciado interno */
+}
+
+.tabs label {
+    font-size: 20px; /* Tamaño etiquetas */
+    font-weight: bold; /* Negrita */
+    margin-right: 20px; /* Espacio entre tabs */
+    cursor: pointer; /* Cursor mano */
+}
+
+.tab {
+    margin-top: 20px; /* Espacio superior */
+}
+
+.swiper-slide {
+    display: flex; /* Alineación en fila */
+    justify-content: center; /* Centra horizontalmente */
+    align-items: center; /* Centra verticalmente */
+    flex-wrap: wrap; /* Salto de línea si no caben */
+    gap: 2rem; /* Espaciado entre productos */
+}
+
+.product {
+    background-color: #ffffff; /* Fondo blanco */
+    border-radius: 10px; /* Bordes redondeados */
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1); /* Sombra ligera */
+    padding: 20px; /* Espaciado interno */
+    width: 250px; /* Ancho fijo */
+    text-align: center; /* Texto centrado */
+}
+
+.product-img img {
+    max-width: 180px; /* Tamaño máximo imagen */
+    height: auto; /* Proporción */
+    margin: 0 auto; /* Centrado */
+    transition: transform 0.3s ease; /* Animación al pasar mouse */
+}
+
+.product-img img:hover {
+    transform: scale(1.05); /* Efecto zoom */
+}
+
+.product h4 {
+    margin-bottom: 10px; /* Espacio inferior */
+    font-size: 18px; /* Tamaño título */
+    color: #0077cc; /* Azul */
+}
+
+.product-txt p {
+    font-size: 14px; /* Tamaño texto */
+    margin-bottom: 10px; /* Espacio inferior */
+}
+
+.product-txt a {
+    display: inline-block; /* Botón */
+    padding: 6px 12px; /* Espaciado interno */
+    background-color: #0077cc; /* Azul */
+    color: white; /* Texto blanco */
+    text-decoration: none; /* Sin subrayado */
+    border-radius: 5px; /* Bordes redondeados */
+}
+
+/* ==== Diseño responsivo ==== */
+@media (max-width: 768px) {
+    .slider {
+        flex-direction: column; /* Pasa de fila a columna */
+        text-align: center; /* Texto centrado */
+    }
+
+    .slider-text, .slider img {
+        max-width: 100%; /* Ancho completo */
+    }
+
+    .swiper-slide {
+        flex-direction: column; /* Apila productos */
+        align-items: center; /* Centra */
+    }
+
+    .product {
+        width: 90%; /* Más ancho en móvil */
+        margin-bottom: 20px; /* Espacio inferior */
+    }
+}
+
+/* ==== Configuración Swiper ==== */
+.swiper-container {
+    width: 100%; /* Ocupa todo el ancho */
+    height: 100%; /* Ocupa todo el alto */
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+    color: #0077cc; /* Color de flechas */
+}
+
+.swiper-pagination {
+    bottom: 10px; /* Posición desde abajo */
+    text-align: center; /* Centrado */
+}
+
+.swiper-pagination-bullet {
+    background: #0077cc; /* Color puntos inactivos */
+}
+
+.swiper-pagination-bullet-active {
+    background: #005fa3; /* Color punto activo */
+}
+
+.swiper-button-pagination {
+    display: block; /* Se asegura que sea visible */
+    margin-top: 20px; /* Espacio superior */
+}
+
+/* ==== Iconos redes sociales dentro del menú ==== */
+.redes-sociales-menu {
+    display: none; /* Oculto por defecto */
+    gap: 10px; /* Espacio entre iconos */
+    padding: 10px 0; /* Espaciado vertical */
+}
+
+.redes-sociales-menu img {
+    width: 25px; /* Ancho icono */
+    height: 25px; /* Alto icono */
+    transition: transform 0.2s; /* Animación suave */
+}
+
+.redes-sociales-menu img:hover {
+    transform: scale(1.2); /* Efecto agrandar */
+}
+
+#menu:checked ~ nav.menu ul .redes-sociales-menu {
+    display: flex; /* Muestra al abrir menú */
+}
+
+/* ==== Estilo carrito de compras fijo ==== */
+.cart-container {
+    position: fixed; /* Siempre visible */
+    top: 15px; /* Distancia desde arriba */
+    right: 20px; /* Distancia desde la derecha */
+    background: #ff6600; /* Fondo naranja */
+    padding: 10px 15px; /* Relleno interno */
+    border-radius: 50px; /* Forma redondeada */
+    display: flex; /* Elementos en fila */
+    align-items: center; /* Centrado vertical */
+    gap: 8px; /* Espacio entre icono y contador */
+    cursor: pointer; /* Cursor de mano */
+    z-index: 2000; /* Por encima de todo */
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2); /* Sombra flotante */
+    transition: background 0.3s ease; /* Efecto color */
+}
+
+.cart-container:hover {
+    background: #ff3300; /* Naranja más oscuro al pasar */
+}
+
+.cart-icon {
+    width: 28px; /* Ancho icono carrito */
+    height: 28px; /* Alto icono carrito */
+}
+
+#cart-count {
+    background: white; /* Fondo del contador */
+    color: #ff6600; /* Texto naranja */
+    font-weight: bold; /* Negrita */
+    padding: 2px 8px; /* Relleno interno */
+    border-radius: 12px; /* Bordes redondeados */
+    font-size: 14px; /* Tamaño número */
+}
+

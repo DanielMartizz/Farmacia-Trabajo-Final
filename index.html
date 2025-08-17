@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Farmacia + React</title>
+    <link rel="stylesheet" href="./estudio/farmacia.css">
+  </head>
+  <body>
+    <!-- Tu HTML original -->
+    <div id="legacy">
+<!-- ===================== ENCABEZADO ===================== -->
+<header>
+    <!-- Contenedor superior con el logo, menú hamburguesa y navegación -->
+    <div class="inicio menu">
+        <!-- Logo principal de la farmacia -->
+        <img class="logo" src="./estudio/imagenes/logoFarmacia.png" alt="Logo Farmacia">
+
+        <!-- Checkbox oculto que controla la apertura/cierre del menú móvil -->
+        <input type="checkbox" id="menu" />
+        
+        <!-- Etiqueta asociada al checkbox que actúa como botón del menú hamburguesa -->
+        <label for="menu">
+            <img class="menu-icon" src="./estudio/imagenes/menu.png" alt="Menú">
+        </label>
+
+        <!-- Navegación principal del sitio -->
+        <nav class="menu">
+            <ul>
+                <!-- Enlaces de navegación que llevan a diferentes secciones -->
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#medicamentos">Medicamentos</a></li>
+                <li><a href="#bebe">Productos para Bebé</a></li>
+                <li><a href="#higiene">Higiene Personal</a></li>
+                <li><a href="#">Contacto</a></li>
+                <li><a href="#">Sobre Nosotros</a></li>
+
+                <!-- Bloque de iconos de redes sociales visible en el menú móvil -->
+                <li class="redes-sociales-menu">
+                    <a href="https://www.instagram.com" target="_blank"><img src="./estudio/imagenes/instagram.png" alt="Instagram"></a>
+                    <a href="https://twitter.com" target="_blank"><img src="./estudio/imagenes/logotipos.png" alt="Twitter"></a>
+                    <a href="https://www.facebook.com" target="_blank"><img src="./estudio/imagenes/facebook.png" alt="Facebook"></a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- Contenedor principal del slider/carousel -->
+    <div class="header-content container">
+        <!-- Swiper slider configurado con la clase personalizada mySwiper-1 -->
+        <div class="swiper mySwiper-1">
+            <div class="swiper-wrapper"> <!-- Contenedor que agrupa todas las diapositivas -->
+                
+                <!-- ====== Diapositiva 1: Medicamentos ====== -->
+                <div class="swiper-slide">
+                    <div class="slider">
+                        <!-- Texto y botón de acción -->
+                        <div class="slider-text">
+                            <h2>Medicamentos</h2>
+                            <p>Favoritos por su eficacia y confianza.</p>
+                            <div class="botones">
+                                <a href="#medicamentos" class="boton1">Comprar</a>
+                            </div>
+                        </div>
+                        <!-- Imagen ilustrativa -->
+                        <div class="medicamentos-img">
+                            <img src="./estudio/imagenes/medicamentos.png" alt="Medicamentos">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ====== Diapositiva 2: Cuidado personal ====== -->
+                <div class="swiper-slide">
+                    <div class="slider">
+                        <div class="slider-text">
+                            <h2>Cuidado personal</h2>
+                            <p>Productos que cuidan tu piel y rutina.</p>
+                            <div class="botones">
+                                <a href="#higiene" class="boton1">Comprar</a>
+                            </div>
+                        </div>
+                        <div class="cuidadopersonal-img">
+                            <img src="./estudio/imagenes/cuidadoPersonal.png" alt="Cuidado personal">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ====== Diapositiva 3: Bebés y maternidad ====== -->
+                <div class="swiper-slide">
+                    <div class="slider">
+                        <div class="slider-text">
+                            <h2>Bebés y maternidad</h2>
+                            <p>Pañales, fórmulas, higiene infantil.</p>
+                            <div class="botones">
+                                <a href="#bebe" class="boton1">Comprar</a>
+                            </div>
+                        </div>
+                        <div class="ProductosBebes-img">
+                            <img src="./estudio/imagenes/productosBebe.png" alt="Productos para bebés">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ====== Diapositiva 4: Servicios ====== -->
+                <div class="swiper-slide">
+                    <div class="slider">
+                        <div class="slider-text">
+                            <h2>Servicios</h2>
+                            <p>Toma de presión, asesoría, envíos.</p>
+                            <div class="botones">
+                                <a href="https://wa.me/521XXXXXXXXXX" target="_blank" class="boton1">Reserva tu atención</a>
+                            </div>
+                        </div>
+                        <div class="servicioFarmacia-img">
+                            <img src="./estudio/imagenes/servicioFarmacia.png" alt="Servicios de farmacia">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Botones de navegación (prev/next) y paginación de Swiper -->
+            <div class="swiper-button-next"></div> <!-- Botón siguiente -->
+            <div class="swiper-button-prev"></div> <!-- Botón anterior -->
+            <div class="swiper-pagination"></div> <!-- Indicadores de páginas -->
+        </div>
+    </div>
+</header>
+
+<!-- ===================== CONTENIDO PRINCIPAL ===================== -->
+<main class="products container">
+    
+    <!-- ===== Categoría Medicamentos ===== -->
+    <h2 id="medicamentos">Medicamentos</h2>
+    <div class="products-grid">
+        <!-- Producto: Acetaminofén -->
+        <div class="product" data-name="Acetaminofén" data-price="3500">
+            <h4>Acetaminofén</h4>
+            <img src="./estudio/imagenes/acetaminofen.png" alt="Acetaminofén 500 mg">
+            <p>Alivia fiebre y dolor leve.</p>
+            <p class="precio">$3.500 COP</p>
+            <button class="boton1 agregar-carrito">Comprar</button>
+        </div>
+
+        <!-- Producto: Naproxeno -->
+        <div class="product" data-name="Naproxeno" data-price="4200">
+            <h4>Naproxeno</h4>
+            <img src="./estudio/imagenes/Naproxeno.png" alt="Naproxeno 500 mg">
+            <p>Para dolores musculares y menstruales.</p>
+            <p class="precio">$4.200 COP</p>
+            <button class="boton1 agregar-carrito">Comprar</button>
+        </div>
+
+        <!-- Producto: Celecoxib -->
+        <div class="product" data-name="Celecoxib" data-price="6800">
+            <h4>Celecoxib</h4>
+            <img src="./estudio/imagenes/celecoxib.png" alt="Celecoxib 200 mg">
+            <p>Ideal para artritis y dolor crónico.</p>
+            <p class="precio">$6.800 COP</p>
+            <button class="boton1 agregar-carrito">Comprar</button>
+        </div>
+    </div>
+
+    <!-- ===== Categoría Bebé ===== -->
+    <h2 id="bebe">Productos para Bebé</h2>
+    <div class="products-grid">
+        <div class="product" data-name="Pañales Huggies" data-price="38000">
+            <h4>Pañales Huggies</h4>
+            <img src="./estudio/imagenes/panales.png" alt="Pañales para bebé">
+            <p>Suavidad y absorción para tu bebé.</p>
+            <p class="precio">$38.000 COP</p>
+            <button class="boton1 agregar-carrito">Comprar</button>
+        </div>
+        <div class="product" data-name="Fórmula Infantil" data-price="52000">
+            <h4>Fórmula Infantil</h4>
+            <img src="./estudio/imagenes/formula.png" alt="Fórmula para bebé">
+            <p>Nutrición completa para tu pequeño.</p>
+            <p class="precio">$52.000 COP</p>
+            <button class="boton1 agregar-carrito">Comprar</button>
+        </div>
+        <div class="product" data-name="Toallitas Húmedas" data-price="12500">
+            <h4>Toallitas Húmedas</h4>
+            <img src="./estudio/imagenes/toallitas.png" alt="Toallitas húmedas">
+            <p>Limpieza suave para piel sensible.</p>
+            <p class="precio">$12.500 COP</p>
+            <button class="boton1 agregar-carrito">Comprar</button>
+        </div>
+    </div>
+
+    <!-- ===== Categoría Higiene Personal ===== -->
+    <h2 id="higiene">Higiene Personal</h2>
+    <div class="products-grid">
+        <div class="product" data-name="Shampoo Herbal" data-price="16500">
+            <h4>Shampoo Herbal</h4>
+            <img src="./estudio/imagenes/shampoo.png" alt="Shampoo Herbal">
+            <p>Cabello limpio y saludable.</p>
+            <p class="precio">$16.500 COP</p>
+            <button class="boton1 agregar-carrito">Comprar</button>
+        </div>
+        <div class="product" data-name="Jabón Neutro" data-price="4500">
+            <h4>Jabón Neutro</h4>
+            <img src="./estudio/imagenes/jabon.png" alt="Jabón Neutro">
+            <p>Protege la piel de irritaciones.</p>
+            <p class="precio">$4.500 COP</p>
+            <button class="boton1 agregar-carrito">Comprar</button>
+        </div>
+        <div class="product" data-name="Pasta Dental" data-price="6800">
+            <h4>Pasta Dental</h4>
+            <img src="./estudio/imagenes/pasta.png" alt="Pasta Dental">
+            <p>Sonrisa fresca y protegida.</p>
+            <p class="precio">$6.800 COP</p>
+            <button class="boton1 agregar-carrito">Comprar</button>
+        </div>
+    </div>
+</main>
+
+<!-- ===================== CARRITO DE COMPRAS FIJO ===================== -->
+<div class="cart-container" id="cart-container">
+    <!-- Icono del carrito -->
+    <img src="./estudio/imagenes/carrito.png" alt="Carrito de compras" class="cart-icon">
+    <!-- Contador de productos en el carrito -->
+    <span id="cart-count">0</span>
+</div> 
+
+<!-- ===================== SCRIPTS ===================== -->
+<!-- Librería Swiper JS para la funcionalidad del slider -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+
+<!-- Archivo JavaScript personalizado que maneja interacción y lógica -->
+<script src="farmacia.js"></script>
+    </div>
+
+    <!-- React root -->
+    <div id="root"></div>
+
+    <!-- Tus scripts originales -->
+    <script src="./estudio/farmacia.js"></script>
+
+    <!-- Vite/React entry -->
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
